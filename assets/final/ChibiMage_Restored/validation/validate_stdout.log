@@ -1,0 +1,381 @@
+00:00.442  blend            | Read blend: "/Users/debjyotis/Downloads/ChibiMage_Restored/ChibiMage_Restored_Animated.blend"
+00:04.342  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_A_front.png'
+00:04.622  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_R_front.png'
+00:05.942  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_A_back.png'
+00:06.392  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_R_back.png'
+00:07.680  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_A_left.png'
+00:08.093  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_R_left.png'
+00:09.263  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_A_right.png'
+00:09.675  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_R_right.png'
+00:10.950  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_A_front34.png'
+00:11.394  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_R_front34.png'
+00:12.774  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_A_face.png'
+00:13.369  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_R_face.png'
+00:14.891  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_A_torso_hands.png'
+00:15.464  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_R_torso_hands.png'
+00:16.705  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_A_orb_accessory.png'
+00:17.199  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_R_orb_accessory.png'
+00:17.799  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_anim.png'
+00:18.255  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_anim.png'
+00:18.697  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_anim.png'
+00:19.134  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_anim.png'
+00:19.582  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_anim.png'
+00:20.037  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_anim.png'
+00:22.529  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/validation/_F.png'
+FBX version: 7400
+FBX version: 7400
+{
+ "blend": {
+  "armature": "SmartRigArmature",
+  "bones": 83,
+  "mesh": "output_unwrapped",
+  "verts": 17418,
+  "polys": 10239,
+  "vertex_groups": 71,
+  "armature_modifier": [
+   "SmartRigArmature"
+  ],
+  "actions": {
+   "SmartRigArmature|Agree_Gesture|BaseLayer": [
+    1.0,
+    781.0
+   ],
+   "SmartRigArmature|All_Night_Dance|BaseLayer": [
+    1.0,
+    491.0
+   ],
+   "SmartRigArmature|Arise|BaseLayer": [
+    1.0,
+    111.0
+   ],
+   "SmartRigArmature|Boom_Dance|BaseLayer": [
+    1.0,
+    429.0
+   ],
+   "SmartRigArmature|Casual_Walk|BaseLayer": [
+    1.0,
+    251.0
+   ],
+   "SmartRigArmature|Dead|BaseLayer": [
+    1.0,
+    179.0
+   ],
+   "SmartRigArmature|Idle|BaseLayer": [
+    1.0,
+    241.0
+   ],
+   "SmartRigArmature|Running|BaseLayer": [
+    1.0,
+    39.0
+   ],
+   "SmartRigArmature|Triple_Combo_Attack|BaseLayer": [
+    1.0,
+    261.0
+   ],
+   "SmartRigArmature|Walking|BaseLayer": [
+    1.0,
+    63.0
+   ],
+   "SmartRigArmature|You_Groove|BaseLayer": [
+    1.0,
+    811.0
+   ]
+  },
+  "fps": 60,
+  "materials": [
+   {
+    "material": "ChibiMage_Restored",
+    "images": [
+     [
+      "ChibiMage_Restored_BaseColor",
+      [
+       4096,
+       4096
+      ],
+      "sRGB",
+      [
+       "Base Color"
+      ]
+     ],
+     [
+      "ChibiMage_Restored_Metallic",
+      [
+       4096,
+       4096
+      ],
+      "Non-Color",
+      [
+       "Metallic"
+      ]
+     ],
+     [
+      "ChibiMage_Restored_Roughness",
+      [
+       4096,
+       4096
+      ],
+      "Non-Color",
+      [
+       "Roughness"
+      ]
+     ],
+     [
+      "ChibiMage_Restored_Normal",
+      [
+       4096,
+       4096
+      ],
+      "Non-Color",
+      [
+       "Color"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "comparison_rest_pose": {
+  "front": {
+   "silhouette_IoU": 0.9898,
+   "mean_abs_rgb_diff_0_255": 5.16,
+   "median_diff": 2.0,
+   "pct_pixels_diff_gt_40": 1.17
+  },
+  "back": {
+   "silhouette_IoU": 0.9898,
+   "mean_abs_rgb_diff_0_255": 3.45,
+   "median_diff": 2.0,
+   "pct_pixels_diff_gt_40": 0.31
+  },
+  "left": {
+   "silhouette_IoU": 0.991,
+   "mean_abs_rgb_diff_0_255": 4.2,
+   "median_diff": 1.67,
+   "pct_pixels_diff_gt_40": 0.84
+  },
+  "right": {
+   "silhouette_IoU": 0.991,
+   "mean_abs_rgb_diff_0_255": 4.84,
+   "median_diff": 2.0,
+   "pct_pixels_diff_gt_40": 1.24
+  },
+  "front34": {
+   "silhouette_IoU": 0.9887,
+   "mean_abs_rgb_diff_0_255": 5.0,
+   "median_diff": 2.0,
+   "pct_pixels_diff_gt_40": 1.0
+  },
+  "face": {
+   "silhouette_IoU": 0.9967,
+   "mean_abs_rgb_diff_0_255": 6.34,
+   "median_diff": 1.67,
+   "pct_pixels_diff_gt_40": 2.87
+  },
+  "torso_hands": {
+   "silhouette_IoU": 0.9939,
+   "mean_abs_rgb_diff_0_255": 5.63,
+   "median_diff": 2.0,
+   "pct_pixels_diff_gt_40": 1.8
+  },
+  "orb_accessory": {
+   "silhouette_IoU": 0.979,
+   "mean_abs_rgb_diff_0_255": 7.83,
+   "median_diff": 2.67,
+   "pct_pixels_diff_gt_40": 3.27
+  }
+ },
+ "animation_check": {
+  "SmartRigArmature|Idle|BaseLayer": {
+   "frame": 97,
+   "range": [
+    1.0,
+    241.0
+   ],
+   "posed_bbox_h": 1.528,
+   "hips_moved_from_rest_m": 0.047
+  },
+  "SmartRigArmature|Casual_Walk|BaseLayer": {
+   "frame": 101,
+   "range": [
+    1.0,
+    251.0
+   ],
+   "posed_bbox_h": 1.629,
+   "hips_moved_from_rest_m": 0.023
+  },
+  "SmartRigArmature|Running|BaseLayer": {
+   "frame": 16,
+   "range": [
+    1.0,
+    39.0
+   ],
+   "posed_bbox_h": 1.601,
+   "hips_moved_from_rest_m": 0.03
+  },
+  "SmartRigArmature|Triple_Combo_Attack|BaseLayer": {
+   "frame": 105,
+   "range": [
+    1.0,
+    261.0
+   ],
+   "posed_bbox_h": 1.277,
+   "hips_moved_from_rest_m": 0.454
+  },
+  "SmartRigArmature|Boom_Dance|BaseLayer": {
+   "frame": 172,
+   "range": [
+    1.0,
+    429.0
+   ],
+   "posed_bbox_h": 1.553,
+   "hips_moved_from_rest_m": 0.071
+  },
+  "SmartRigArmature|Dead|BaseLayer": {
+   "frame": 72,
+   "range": [
+    1.0,
+    179.0
+   ],
+   "posed_bbox_h": 1.54,
+   "hips_moved_from_rest_m": 0.079
+  }
+ },
+ "fbx_reimport": {
+  "armature": "SmartRigArmature",
+  "bones": 83,
+  "mesh": "output_unwrapped",
+  "verts": 17418,
+  "polys": 10239,
+  "vertex_groups": 71,
+  "armature_modifier": [
+   "SmartRigArmature"
+  ],
+  "actions": {
+   "SmartRigArmature|Agree_Gesture": [
+    1.0,
+    781.0
+   ],
+   "SmartRigArmature|All_Night_Dance": [
+    1.0,
+    491.0
+   ],
+   "SmartRigArmature|Arise": [
+    1.0,
+    111.0
+   ],
+   "SmartRigArmature|Boom_Dance": [
+    1.0,
+    429.0
+   ],
+   "SmartRigArmature|Casual_Walk": [
+    1.0,
+    251.0
+   ],
+   "SmartRigArmature|Dead": [
+    1.0,
+    179.0
+   ],
+   "SmartRigArmature|Idle": [
+    1.0,
+    241.0
+   ],
+   "SmartRigArmature|Running": [
+    1.0,
+    39.0
+   ],
+   "SmartRigArmature|Triple_Combo_Attack": [
+    1.0,
+    261.0
+   ],
+   "SmartRigArmature|Walking": [
+    1.0,
+    63.0
+   ],
+   "SmartRigArmature|You_Groove": [
+    1.0,
+    811.0
+   ]
+  },
+  "fps": 60,
+  "materials": [
+   {
+    "material": "ChibiMage_Restored",
+    "images": [
+     [
+      "ChibiMage_Restored_BaseColor",
+      [
+       4096,
+       4096
+      ],
+      "sRGB",
+      [
+       "Base Color"
+      ]
+     ],
+     [
+      "ChibiMage_Restored_Normal",
+      [
+       4096,
+       4096
+      ],
+      "Non-Color",
+      [
+       "Color"
+      ]
+     ],
+     [
+      "ChibiMage_Restored_Roughness",
+      [
+       4096,
+       4096
+      ],
+      "Non-Color",
+      [
+       "Roughness"
+      ]
+     ],
+     [
+      "ChibiMage_Restored_Metallic",
+      [
+       4096,
+       4096
+      ],
+      "Non-Color",
+      [
+       "Metallic"
+      ]
+     ]
+    ]
+   }
+  ],
+  "bbox": [
+   [
+    -0.44479483366012573,
+    -0.3027793765068054,
+    -5.439363803816377e-08
+   ],
+   [
+    0.4447948932647705,
+    0.3027791380882263,
+    1.6200003623962402
+   ]
+  ]
+ },
+ "fbx_clip_names_and_ranges_match_source": true,
+ "fbx_take_names": [
+  "Agree_Gesture",
+  "All_Night_Dance",
+  "Arise",
+  "Boom_Dance",
+  "Casual_Walk",
+  "Dead",
+  "Idle",
+  "Running",
+  "Triple_Combo_Attack",
+  "Walking",
+  "You_Groove"
+ ]
+}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

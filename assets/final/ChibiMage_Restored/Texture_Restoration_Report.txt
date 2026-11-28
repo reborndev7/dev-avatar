@@ -1,0 +1,130 @@
+CHIBI MAGE: TEXTURE RESTORATION REPORT
+=======================================
+Date: 2026-11-27    Blender 5.3.0 (macOS, Apple M4 Pro, Cycles on Metal GPU)
+
+SOURCES (read only, never written)
+  Source A: ~/Downloads/chibi_mage_character.fbx
+            The brief names "chibi_mage_character(3).fbx", but no file by that name exists on this Mac.
+            Two copies of chibi_mage_character.fbx exist with the same md5 (8cd1cec14a0d9daa3951a4d4570efe80),
+            and that file was used. The md5 is unchanged after the run.
+            Roughness/metallic sidecars: ~/Downloads/chibi_mage_character/textures/ (they match A's UV0, per materials.json)
+  Source B: ~/Downloads/Meshy_AI_model_1_20261127_animated_mixamo_60fps_All_animation.zip
+            Extracted to ChibiMage_Restored/input_B/. The zip itself was not modified.
+  The screenshot mentioned in the brief was not attached. B's broken look was reproduced here instead
+  (diagnostics/B_asis_*.png).
+
+1. WHAT WAS WRONG
+-----------------
+Source A                            Source B
+  mesh_0, 858,919 verts               output_unwrapped, 17,418 verts
+  1,613,002 tris, 1,162 loose parts   10,239 tris, 3,694 loose parts (split at UV seams)
+  centered at origin, 1.90 m tall     feet at z=0, 1.62 m tall
+  UVMap (A's own 4K atlas)            UVMap (a completely different, non-overlapping atlas)
+  Material_0: base, normal, alpha     BakedMaterial: base, metallic, roughness (4K)
+  no armature, no actions             SmartRigArmature, 83 bones, 71 vertex groups,
+                                      <=4 influences/vertex, 11 actions at 60 fps
+
+Meshy remeshed the character to about 10k triangles for rigging and gave it a new UV unwrap. B's own
+baked texture does not match B's UVs, which causes the irregular patches (diagnostics/B_asis_front.png).
+Vertex order, topology, UVs and segmentation all changed. Material count did not change (1 slot each).
+This is CASE C: different topology, so UVs and material assignments cannot be copied over.
+
+Surface correspondence was measured before anything was changed (diagnostics/align_uv.json and check_rays.log):
+  - A->B alignment is a uniform scale of 0.84935 plus a translation of (0.0013, 0.0014, 0.8113).
+    Rotation is within 0.02 deg of identity (ICP fit).
+  - Exact BVH distance from each B face to aligned A: median 1.2 mm, p99 4.7 mm, max 7.1 mm (on a 1.62 m character).
+  - B's UVMap has 0.0% overlap and 58% coverage, so it is a valid bake target.
+  - B's custom normals agree with its face normals (no flipped parts).
+  Correspondence is reliable, so a projection bake is safe.
+
+2. METHOD USED
+--------------
+Surface-projection bake (Cycles, Selected to Active):
+  - B is held in its bind (REST) pose. A copy of A is aligned to it with the fitted transform. This copy lives only
+    in the working scene and is deleted before saving.
+  - Ray strategy: no cage, cage_extrusion 10 mm, max_ray_distance 20 mm. These limits come from the
+    measured max deviation of 7.1 mm. Short rays keep the bake from hitting neighbouring parts
+    (hair layers, fingers, cape/robe overlap, orb rings).
+  - Passes, each 4096x4096 and baked onto B's EXISTING UVMap:
+      Base colour  <- A base colour (Emission pass, sRGB)
+      Metallic     <- A metalness sidecar (Emission pass, Non-Color)
+      Roughness    <- A roughness sidecar (Emission pass, Non-Color)
+      Normal       <- A shading normal, i.e. high-poly geometry plus A's normal map (tangent space, Non-Color).
+                      A's material uses a normal map, so this pass is required.
+    Margin 16 px (extend).
+  - A's alpha is 1.0 everywhere (checked), so no alpha pass is needed.
+  - B gets one new material, "ChibiMage_Restored" (Principled BSDF with the 4 baked maps), in its single slot.
+    The old broken BakedMaterial and its images were removed.
+
+UVs: B's UVs were kept as they are; nothing was re-unwrapped. The textures were rebaked, not transferred.
+B's UVMap has no overlap, so keeping it leaves B's mesh untouched (UV md5 is unchanged).
+
+3. RIG / ANIMATION PRESERVATION (verified by fingerprint, before vs after)
+-------------------------------------------------------------------------
+Unchanged: armature name, all 83 bone names and rest matrices (md5), mesh vertex coordinates (md5), UVs (md5),
+71 vertex-group names, the full weight matrix (md5), the Armature modifier and parent, all 11 actions with
+frame ranges and keyframe data (md5), and the 60 fps scene rate.
+No transforms were applied and no meshes were joined. Only the material changed.
+(The fingerprint check caught an fps reset from 60 to 24 caused by importing A. It was fixed in the script, and
+the final run shows no differences.)
+
+Clips: Agree_Gesture 1-781, All_Night_Dance 1-491, Arise 1-111, Boom_Dance 1-429, Casual_Walk 1-251, Dead 1-179,
+       Idle 1-241, Running 1-39, Triple_Combo_Attack 1-261, Walking 1-63, You_Groove 1-811.
+FBX: Blender's exporter normally names takes "<object>|<action>", which adds a prefix on every round trip.
+The script exports each take under its original Source B take name ("Idle", "Running", ...). After re-importing the
+exported FBX, Blender shows the actions as "SmartRigArmature|Idle", the same way it shows Source B's
+"SmartRigArmature|Idle|BaseLayer", minus Meshy's layer suffix. Clip names and ranges match the source exactly.
+
+4. VERIFICATION RESULTS (validation/validation_report.json)
+-----------------------------------------------------------
+Rendered with identical EEVEE settings, camera, sun and world. Source A (aligned) and the restored B are rendered separately
+from the same camera. Columns in each compare_*.png: original | restored | per-pixel difference (green = match,
+red = differs).
+
+  view            silhouette IoU   mean |diff| /255   median   % px diff>40
+  front           0.990            5.2                2.0      1.2
+  back            0.990            3.5                2.0      0.3
+  left            0.991            4.2                1.7      0.8
+  right           0.991            4.8                2.0      1.2
+  front 3/4       0.989            5.0                2.0      1.0
+  face close-up   0.997            6.3                1.7      2.9
+  torso + hands   0.994            5.6                2.0      1.8
+  orb accessory   0.979            7.8                2.7      3.3
+
+Visual inspection (done by eye on the renders, not only from the metrics):
+  - Face, eyes, eyebrows, beard, the white hair streak, purple/gold robe trim, cream sash with gold emblem, hand
+    wraps, gloves, boots and the purple orb all match A's colour layout. There are no irregular patches and no missing materials.
+  - Animation poses (validation/animation_poses.png) render correctly for Idle, Casual_Walk, Running,
+    Triple_Combo_Attack, Boom_Dance and Dead. Textures follow the deformation and no tearing was seen.
+  - The FBX was re-imported into a clean scene: 83 bones, 17,418 verts, 71 vertex groups, Armature modifier, 60 fps,
+    11 clips, and 4 embedded 4K textures with correct colour spaces and sockets. Its render
+    (validation/fbx_reimport_front.png) matches the .blend.
+  - Ray misses inside B's UV islands: 1.12% of texels, almost all partially covered edge texels at island borders
+    (intermediate/basecolor_margin0_missdetect.png). The 16 px margin fills them.
+
+5. LIMITATIONS (honest)
+-----------------------
+  - B's geometry is a 10k-triangle approximation of A's 1.6M triangles, so it cannot be pixel-identical to A. Thin parts that Meshy
+    simplified (the orb's thin rings, hair-strand tips, cape hem) have slightly different silhouettes (IoU 0.98-0.99).
+    The texture is correct, but B's mesh cannot carry geometry it does not have.
+  - Thin light/dark seam lines (1-2 px at render scale) appear along some sharp colour edges where B's coarse surface
+    lies over a different part of A: hairline/forehead, under the moustache, robe trim edges. These are the red
+    lines in compare_face.png. They are small and only visible in close-ups.
+  - B is shaded smooth with Meshy's custom normals, which were not touched. The baked normal map restores A's
+    surface detail. B does not become more "faceted" than it already was, and A's look is reproduced.
+  - Texel density follows B's existing UV layout (58% coverage), so very fine detail is slightly softer than A's own 4K atlas.
+  - If 1-2 px seams are unacceptable in close-ups, the safer next step is to re-unwrap B with larger islands
+    in seam-critical areas (face, hair) and rebake. That changes B's UV channel; the rig is not affected.
+
+6. FILES
+--------
+  ChibiMage_Restored_Animated.blend         rigged, textured character, 11 actions (fake user), 4 textures packed
+  ChibiMage_Restored_Animated.fbx           same, embedded textures, original clip names
+  textures/                                 the 4 baked 4K PNGs (also embedded/packed)
+  ChibiMage_Comparison_Original_vs_Restored.png   front: original | restored | diff
+  ChibiMage_Comparison_Face_Closeup.png           face close-up: original | restored | diff
+  validation/                               all comparison views, animation_poses.png, fbx_reimport_front.png, JSON
+  diagnostics/                              diagnostic_report.txt/.json, align_uv.json, check_rays.log, A/B previews
+  intermediate/                             restore log, before/after fingerprints, ray-miss image
+  scripts/run_pipeline.sh                   reproducible end-to-end run, safe to re-run (writes only in this folder)
+  scripts/inspect.py, preview.py, analyze_align_uv.py, check_rays.py, check_normals.py, restore.py, validate.py

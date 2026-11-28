@@ -1,0 +1,498 @@
+================================================================================
+SOURCE A /Users/debjyotis/Downloads/chibi_mage_character.fbx
+================================================================================
+OBJECT 'mesh_0' type=MESH parent=Null loc=(0.0, 0.0, 0.0) rot=(0.0, -0.0, 0.0) scale=(1.0, 1.0, 1.0)
+{
+ "verts": 858919,
+ "edges": 2470759,
+ "polys": 1613002,
+ "loops": 4839006,
+ "tris": 1613002,
+ "bbox_world_min": [
+  -0.5250999927520752,
+  -0.359499990940094,
+  -0.9527000188827515
+ ],
+ "bbox_world_max": [
+  0.5217000246047974,
+  0.35569998621940613,
+  0.9503999948501587
+ ],
+ "uv_layers": {
+  "UVMap": {
+   "min": [
+    0.0,
+    0.0
+   ],
+   "max": [
+    1.0,
+    1.0
+   ],
+   "mean": [
+    0.4934000074863434,
+    0.5002999901771545
+   ],
+   "unique_uv_approx": 826991
+  }
+ },
+ "materials": [
+  {
+   "slot": 0,
+   "name": "Material_0",
+   "faces": 1613002,
+   "images": [
+    {
+     "node": "Image Texture",
+     "image": "texture_271244133",
+     "file": "/Users/debjyotis/Downloads/5c421d1a-4fbb-46ff-8fca-2eb74380801f.png",
+     "size": [
+      4096,
+      4096
+     ],
+     "colorspace": "sRGB",
+     "packed": true,
+     "links": [
+      "Base Color@Principled BSDF"
+     ]
+    },
+    {
+     "node": "Image Texture.001",
+     "image": "texture_606506808",
+     "file": "/Users/debjyotis/Downloads/c7616aef-ee74-41a6-b0f0-1c9e5c6e6270.png",
+     "size": [
+      4096,
+      4096
+     ],
+     "colorspace": "Non-Color",
+     "packed": true,
+     "links": [
+      "Color@Normal Map"
+     ]
+    },
+    {
+     "node": "Image Texture.002",
+     "image": "texture_271244133.001",
+     "file": "/Users/debjyotis/Downloads/5c421d1a-4fbb-46ff-8fca-2eb74380801f.png",
+     "size": [
+      4096,
+      4096
+     ],
+     "colorspace": "Non-Color",
+     "packed": true,
+     "links": [
+      "Alpha@Principled BSDF"
+     ]
+    }
+   ]
+  }
+ ],
+ "vertex_groups": 0,
+ "loose_parts": 1162,
+ "first_verts_local": [
+  [
+   -0.5251100063323975,
+   0.4536300003528595,
+   0.14799000322818756
+  ],
+  [
+   -0.5250800251960754,
+   0.45489999651908875,
+   0.148049995303154
+  ],
+  [
+   -0.5250499844551086,
+   0.45434001088142395,
+   0.14729000627994537
+  ]
+ ],
+ "modifiers": []
+}
+OBJECT 'Null' type=EMPTY parent=None loc=(0.0, 0.0, 0.0) rot=(1.5708, -0.0, 0.0) scale=(1.0, 1.0, 1.0)
+ACTIONS: {}
+IMAGES: [('texture_271244133', [4096, 4096], 'sRGB', '/Users/debjyotis/Downloads/5c421d1a-4fbb-46ff-8fca-2eb74380801f.png', True), ('texture_271244133.001', [4096, 4096], 'Non-Color', '/Users/debjyotis/Downloads/5c421d1a-4fbb-46ff-8fca-2eb74380801f.png', True), ('texture_606506808', [4096, 4096], 'Non-Color', '/Users/debjyotis/Downloads/c7616aef-ee74-41a6-b0f0-1c9e5c6e6270.png', True)]
+================================================================================
+SOURCE B /Users/debjyotis/Downloads/ChibiMage_Restored/input_B/Meshy_AI_model_1_20261127_animated_mixamo_60fps_All_animation/Meshy_AI_model_1_20261127_animated_mixamo_60fps_All_animation.fbx
+================================================================================
+OBJECT 'SmartRigArmature' type=ARMATURE parent=None loc=(0.0, 0.0, 0.0) rot=(1.5708, -0.0, 0.0) scale=(1.0, 1.0, 1.0)
+{
+ "bones": 83,
+ "names": [
+  "mixamorig:Hips",
+  "mixamorig:Spine",
+  "mixamorig:Spine1",
+  "mixamorig:Spine2",
+  "mixamorig:Neck",
+  "mixamorig:Head",
+  "mixamorig:HeadTop_End",
+  "Bone_044",
+  "Bone_043",
+  "Bone_046",
+  "Bone_045",
+  "Bone_048",
+  "Bone_047",
+  "Bone_050",
+  "Bone_049",
+  "Bone_052",
+  "Bone_051",
+  "headfront",
+  "mixamorig:LeftShoulder",
+  "mixamorig:LeftArm",
+  "mixamorig:LeftForeArm",
+  "mixamorig:LeftHand",
+  "mixamorig:LeftHandThumb1",
+  "mixamorig:LeftHandThumb2",
+  "mixamorig:LeftHandThumb3",
+  "mixamorig:LeftHandThumb4",
+  "mixamorig:LeftHandRing1",
+  "mixamorig:LeftHandRing2",
+  "mixamorig:LeftHandRing3",
+  "mixamorig:LeftHandRing4",
+  "mixamorig:LeftHandPinky1",
+  "mixamorig:LeftHandPinky2",
+  "mixamorig:LeftHandPinky3",
+  "mixamorig:LeftHandPinky4",
+  "mixamorig:LeftHandMiddle1",
+  "mixamorig:LeftHandMiddle2",
+  "mixamorig:LeftHandMiddle3",
+  "mixamorig:LeftHandMiddle4",
+  "Bone_039",
+  "Bone_038",
+  "mixamorig:RightShoulder",
+  "mixamorig:RightArm",
+  "mixamorig:RightForeArm",
+  "mixamorig:RightHand",
+  "mixamorig:RightHandThumb1",
+  "mixamorig:RightHandThumb2",
+  "mixamorig:RightHandThumb3",
+  "mixamorig:RightHandThumb4",
+  "mixamorig:RightHandRing1",
+  "mixamorig:RightHandRing2",
+  "mixamorig:RightHandRing3",
+  "mixamorig:RightHandRing4",
+  "mixamorig:RightHandPinky1",
+  "mixamorig:RightHandPinky2",
+  "mixamorig:RightHandPinky3",
+  "mixamorig:RightHandPinky4",
+  "mixamorig:RightHandMiddle1",
+  "mixamorig:RightHandMiddle2",
+  "mixamorig:RightHandMiddle3",
+  "mixamorig:RightHandMiddle4",
+  "Bone_034",
+  "Bone_033",
+  "Bone_032",
+  "Bone_031",
+  "Bone_030",
+  "mixamorig:LeftUpLeg",
+  "mixamorig:LeftLeg",
+  "mixamorig:LeftFoot",
+  "mixamorig:LeftToeBase",
+  "mixamorig:LeftToe_End",
+  "mixamorig:RightUpLeg",
+  "mixamorig:RightLeg",
+  "mixamorig:RightFoot",
+  "mixamorig:RightToeBase",
+  "mixamorig:RightToe_End",
+  "Bone_003",
+  "Bone_002",
+  "Bone_005",
+  "Bone_004",
+  "Bone_010",
+  "Bone_009",
+  "Bone_012",
+  "Bone_011"
+ ],
+ "action": "SmartRigArmature|Running|BaseLayer",
+ "nla_tracks": []
+}
+OBJECT 'output_unwrapped' type=MESH parent=SmartRigArmature loc=(0.0, 0.0, 0.0) rot=(0.0, -0.0, 0.0) scale=(1.0, 1.0, 1.0)
+{
+ "verts": 17418,
+ "edges": 23972,
+ "polys": 10239,
+ "loops": 30717,
+ "tris": 10239,
+ "bbox_world_min": [
+  -0.4447999894618988,
+  -0.3027999997138977,
+  0.0
+ ],
+ "bbox_world_max": [
+  0.4447999894618988,
+  0.3027999997138977,
+  1.6200000047683716
+ ],
+ "uv_layers": {
+  "UVMap": {
+   "min": [
+    0.0,
+    0.0
+   ],
+   "max": [
+    0.9998999834060669,
+    0.9990000128746033
+   ],
+   "mean": [
+    0.5088000297546387,
+    0.49540001153945923
+   ],
+   "unique_uv_approx": 9370
+  }
+ },
+ "materials": [
+  {
+   "slot": 0,
+   "name": "BakedMaterial",
+   "faces": 10239,
+   "images": [
+    {
+     "node": "Image Texture",
+     "image": "BakedMaterial_baseColor.png",
+     "file": "/Users/debjyotis/Downloads/ChibiMage_Restored/input_B/Meshy_AI_model_1_20261127_animated_mixamo_60fps_All_animation/BakedMaterial_baseColor.png",
+     "size": [
+      4096,
+      4096
+     ],
+     "colorspace": "sRGB",
+     "packed": true,
+     "links": [
+      "Base Color@Principled BSDF"
+     ]
+    },
+    {
+     "node": "Image Texture.001",
+     "image": "BakedMaterial_roughness.png",
+     "file": "/Users/debjyotis/Downloads/ChibiMage_Restored/input_B/Meshy_AI_model_1_20261127_animated_mixamo_60fps_All_animation/BakedMaterial_roughness.png",
+     "size": [
+      4096,
+      4096
+     ],
+     "colorspace": "Non-Color",
+     "packed": true,
+     "links": [
+      "Roughness@Principled BSDF"
+     ]
+    },
+    {
+     "node": "Image Texture.002",
+     "image": "BakedMaterial_metallic.png",
+     "file": "/Users/debjyotis/Downloads/ChibiMage_Restored/input_B/Meshy_AI_model_1_20261127_animated_mixamo_60fps_All_animation/BakedMaterial_metallic.png",
+     "size": [
+      4096,
+      4096
+     ],
+     "colorspace": "Non-Color",
+     "packed": true,
+     "links": [
+      "Metallic@Principled BSDF"
+     ]
+    }
+   ]
+  }
+ ],
+ "vertex_groups": 71,
+ "skin": {
+  "verts_weighted": 17418,
+  "max_influences": 4,
+  "mean_influences": 3.29,
+  "groups": [
+   "mixamorig:Hips",
+   "mixamorig:Spine",
+   "mixamorig:Spine1",
+   "mixamorig:Spine2",
+   "mixamorig:Neck",
+   "mixamorig:Head",
+   "Bone_044",
+   "Bone_043",
+   "Bone_046",
+   "Bone_045",
+   "Bone_048",
+   "Bone_047",
+   "Bone_050",
+   "Bone_049",
+   "Bone_052",
+   "Bone_051",
+   "mixamorig:LeftShoulder",
+   "mixamorig:LeftArm",
+   "mixamorig:LeftForeArm",
+   "mixamorig:LeftHand",
+   "mixamorig:LeftHandThumb1",
+   "mixamorig:LeftHandThumb2",
+   "mixamorig:LeftHandThumb3",
+   "mixamorig:LeftHandRing1",
+   "mixamorig:LeftHandRing2",
+   "mixamorig:LeftHandRing3",
+   "mixamorig:LeftHandPinky1",
+   "mixamorig:LeftHandPinky2",
+   "mixamorig:LeftHandPinky3",
+   "mixamorig:LeftHandMiddle1",
+   "mixamorig:LeftHandMiddle2",
+   "mixamorig:LeftHandMiddle3",
+   "Bone_039",
+   "Bone_038",
+   "mixamorig:RightShoulder",
+   "mixamorig:RightArm",
+   "mixamorig:RightForeArm",
+   "mixamorig:RightHand",
+   "mixamorig:RightHandThumb1",
+   "mixamorig:RightHandThumb2",
+   "mixamorig:RightHandThumb3",
+   "mixamorig:RightHandRing1",
+   "mixamorig:RightHandRing2",
+   "mixamorig:RightHandRing3",
+   "mixamorig:RightHandPinky1",
+   "mixamorig:RightHandPinky2",
+   "mixamorig:RightHandPinky3",
+   "mixamorig:RightHandMiddle1",
+   "mixamorig:RightHandMiddle2",
+   "mixamorig:RightHandMiddle3",
+   "Bone_034",
+   "Bone_033",
+   "Bone_032",
+   "Bone_031",
+   "Bone_030",
+   "mixamorig:LeftUpLeg",
+   "mixamorig:LeftLeg",
+   "mixamorig:LeftFoot",
+   "mixamorig:LeftToeBase",
+   "mixamorig:RightUpLeg",
+   "mixamorig:RightLeg",
+   "mixamorig:RightFoot",
+   "mixamorig:RightToeBase",
+   "Bone_003",
+   "Bone_002",
+   "Bone_005",
+   "Bone_004",
+   "Bone_010",
+   "Bone_009",
+   "Bone_012",
+   "Bone_011"
+  ]
+ },
+ "loose_parts": 3694,
+ "first_verts_local": [
+  [
+   -0.08726000040769577,
+   1.4178800582885742,
+   0.2760699987411499
+  ],
+  [
+   -0.08726000040769577,
+   1.4178800582885742,
+   0.2760699987411499
+  ],
+  [
+   -0.08726000040769577,
+   1.4178800582885742,
+   0.2760699987411499
+  ]
+ ],
+ "modifiers": [
+  [
+   "ARMATURE",
+   "SmartRigArmature"
+  ]
+ ]
+}
+ACTIONS: {
+ "SmartRigArmature|Agree_Gesture|BaseLayer": {
+  "frame_range": [
+   1.0,
+   781.0
+  ],
+  "users": 1,
+  "fcurves": 560
+ },
+ "SmartRigArmature|All_Night_Dance|BaseLayer": {
+  "frame_range": [
+   1.0,
+   491.0
+  ],
+  "users": 1,
+  "fcurves": 560
+ },
+ "SmartRigArmature|Arise|BaseLayer": {
+  "frame_range": [
+   1.0,
+   111.0
+  ],
+  "users": 1,
+  "fcurves": 560
+ },
+ "SmartRigArmature|Boom_Dance|BaseLayer": {
+  "frame_range": [
+   1.0,
+   429.0
+  ],
+  "users": 1,
+  "fcurves": 560
+ },
+ "SmartRigArmature|Casual_Walk|BaseLayer": {
+  "frame_range": [
+   1.0,
+   251.0
+  ],
+  "users": 1,
+  "fcurves": 560
+ },
+ "SmartRigArmature|Dead|BaseLayer": {
+  "frame_range": [
+   1.0,
+   179.0
+  ],
+  "users": 1,
+  "fcurves": 560
+ },
+ "SmartRigArmature|Idle|BaseLayer": {
+  "frame_range": [
+   1.0,
+   241.0
+  ],
+  "users": 1,
+  "fcurves": 560
+ },
+ "SmartRigArmature|Running|BaseLayer": {
+  "frame_range": [
+   1.0,
+   39.0
+  ],
+  "users": 2,
+  "fcurves": 560
+ },
+ "SmartRigArmature|Triple_Combo_Attack|BaseLayer": {
+  "frame_range": [
+   1.0,
+   261.0
+  ],
+  "users": 1,
+  "fcurves": 560
+ },
+ "SmartRigArmature|Walking|BaseLayer": {
+  "frame_range": [
+   1.0,
+   63.0
+  ],
+  "users": 1,
+  "fcurves": 560
+ },
+ "SmartRigArmature|You_Groove|BaseLayer": {
+  "frame_range": [
+   1.0,
+   811.0
+  ],
+  "users": 1,
+  "fcurves": 560
+ }
+}
+IMAGES: [('BakedMaterial_baseColor.png', [4096, 4096], 'sRGB', '/Users/debjyotis/Downloads/ChibiMage_Restored/input_B/Meshy_AI_model_1_20261127_animated_mixamo_60fps_All_animation/BakedMaterial_baseColor.png', True), ('BakedMaterial_metallic.png', [4096, 4096], 'Non-Color', '/Users/debjyotis/Downloads/ChibiMage_Restored/input_B/Meshy_AI_model_1_20261127_animated_mixamo_60fps_All_animation/BakedMaterial_metallic.png', True), ('BakedMaterial_roughness.png', [4096, 4096], 'Non-Color', '/Users/debjyotis/Downloads/ChibiMage_Restored/input_B/Meshy_AI_model_1_20261127_animated_mixamo_60fps_All_animation/BakedMaterial_roughness.png', True)]
+================================================================================
+COMPARISON
+================================================================================
+verts: A=[858919] B=[17418]
+edges: A=[2470759] B=[23972]
+polys: A=[1613002] B=[10239]
+tris: A=[1613002] B=[10239]
+loose_parts: A=[1162] B=[3694]
+bbox A: [([-0.5250999927520752, -0.359499990940094, -0.9527000188827515], [0.5217000246047974, 0.35569998621940613, 0.9503999948501587])]
+bbox B: [([-0.4447999894618988, -0.3027999997138977, 0.0], [0.4447999894618988, 0.3027999997138977, 1.6200000047683716])]
+Identical vertex/poly counts: False
+B->A nearest-vertex distance (subsampled A): median=0.12280 p95=0.58520 max=0.67083  (A bbox diag=2.2868)

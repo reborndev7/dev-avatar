@@ -1,0 +1,9 @@
+FBX version: 7400
+FBX version: 7400
+evaluated B bbox z 1.4534966119583714e-08 1.6200000047683716
+nearest dist pct 50/95/99/max [0.00124 0.00352 0.00469 0.00713]
+ray hit fraction (ext .01, dist .02): 0.9923
+ray hit depth pct [0.0045 0.0092 0.0124]
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

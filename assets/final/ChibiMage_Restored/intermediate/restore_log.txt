@@ -1,0 +1,14 @@
+B imported: output_unwrapped 17418 verts, 83 bones, 11 actions, fps 60
+B smooth-shaded polys: 1.000
+A aligned with scale 0.84935 t [0.0013, 0.0014, 0.8113]
+A base colour alpha min/mean: 1.0 1.0
+baked base margin=0 in 8.0s
+ray-miss texels inside B UV islands: 1.1223% (109603 of 9766077)
+baked base margin=16 in 7.8s
+baked metal margin=16 in 7.5s
+baked rough margin=16 in 7.2s
+baked normal margin=16 in 9.5s
+rig/mesh/weights/actions unchanged after restore: True 
+saved /Users/debjyotis/Downloads/ChibiMage_Restored/ChibiMage_Restored_Animated.blend
+FBX take names: ['Agree_Gesture', 'All_Night_Dance', 'Arise', 'Boom_Dance', 'Casual_Walk', 'Dead', 'Idle', 'Running', 'Triple_Combo_Attack', 'Walking', 'You_Groove']
+saved /Users/debjyotis/Downloads/ChibiMage_Restored/ChibiMage_Restored_Animated.fbx

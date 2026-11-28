@@ -1,0 +1,10 @@
+/Users/debjyotis/Downloads/ChibiMage_Restored/scripts/preview.py:19: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w = bpy.data.worlds.new("W"); sc.world = w; w.use_nodes = True
+00:01.693  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/diagnostics/B_asis_front.png'
+00:02.104  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/diagnostics/B_asis_back.png'
+00:02.488  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/diagnostics/B_asis_side.png'
+00:02.998  render           | Saved: '/Users/debjyotis/Downloads/ChibiMage_Restored/diagnostics/B_asis_face.png'
+FBX version: 7400
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

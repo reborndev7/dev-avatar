@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.DS_Store
+.impeccable/
+public/draco/
+native/devsay
+whisper/*.bin
+# Raw art sources: several files exceed GitHub's 100 MB limit
+assets/source/
+assets/cape/
+assets/final/**/*.blend
+assets/final/**/*.fbx
+assets/final/**/*.png
+assets/final/**/*.zip
+assets/final/**/*.glb
+assets/final/**/input_B/

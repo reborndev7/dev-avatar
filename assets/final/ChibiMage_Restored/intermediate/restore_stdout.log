@@ -1,0 +1,33 @@
+FBX version: 7400
+[restore] B imported: output_unwrapped 17418 verts, 83 bones, 11 actions, fps 60
+[restore] B smooth-shaded polys: 1.000
+FBX version: 7400
+[restore] A aligned with scale 0.84935 t [0.0013, 0.0014, 0.8113]
+[restore] A base colour alpha min/mean: 1.0 1.0
+Info: Circular dependency for image "ChibiMage_Restored_BaseColor" from object "output_unwrapped"
+Info: Baking map saved to internal image, save it externally or pack it
+[restore] baked base margin=0 in 8.0s
+[restore] ray-miss texels inside B UV islands: 1.1223% (109603 of 9766077)
+Info: Circular dependency for image "ChibiMage_Restored_BaseColor" from object "output_unwrapped"
+Info: Baking map saved to internal image, save it externally or pack it
+[restore] baked base margin=16 in 7.8s
+Info: Circular dependency for image "ChibiMage_Restored_Metallic" from object "output_unwrapped"
+Info: Baking map saved to internal image, save it externally or pack it
+[restore] baked metal margin=16 in 7.5s
+Info: Circular dependency for image "ChibiMage_Restored_Roughness" from object "output_unwrapped"
+Info: Baking map saved to internal image, save it externally or pack it
+[restore] baked rough margin=16 in 7.2s
+Info: Baking map saved to internal image, save it externally or pack it
+[restore] baked normal margin=16 in 9.5s
+[restore] rig/mesh/weights/actions unchanged after restore: True 
+Info: Saved as "ChibiMage_Restored_Animated.blend"
+[restore] saved /Users/debjyotis/Downloads/ChibiMage_Restored/ChibiMage_Restored_Animated.blend
+[restore] FBX take names: ['Agree_Gesture', 'All_Night_Dance', 'Arise', 'Boom_Dance', 'Casual_Walk', 'Dead', 'Idle', 'Running', 'Triple_Combo_Attack', 'Walking', 'You_Groove']
+
+FBX export starting... '/Users/debjyotis/Downloads/ChibiMage_Restored/ChibiMage_Restored_Animated.fbx'
+(bpy.data.armatures['SmartRigArmature'], 'POSE')
+export finished in 3.5767 sec.
+[restore] saved /Users/debjyotis/Downloads/ChibiMage_Restored/ChibiMage_Restored_Animated.fbx
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit
